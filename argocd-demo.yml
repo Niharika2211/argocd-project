@@ -18,7 +18,7 @@ metadata:
   name: web
 spec:
   serviceName: "nginx-headless"
-  replicas: 6
+  replicas: 2
   selector:
     matchLabels:
       app: nginx
